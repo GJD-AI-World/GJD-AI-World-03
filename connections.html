@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Connections | SkillSwap</title>
+    <link rel="icon" type="image/svg+xml" href="assets/skillswap-favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="connections.css">
+    <script src="localization.js" defer></script>
+    <script src="site.js" defer></script>
+    <script src="connections.js" defer></script>
+  </head>
+  <body data-page="connections">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div data-site-header></div>
+    <main id="main" class="connections-page" data-page-content>
+      <header class="connections-heading">
+        <h1>Connections</h1>
+        <p>Choose a profile to try a match. Online status and match results are simulated for this demo.</p>
+      </header>
+      <div class="connections-layout">
+        <section class="connections-roster" aria-labelledby="online-profiles">
+          <h2 id="online-profiles">Online profiles</h2>
+          <div class="connections-viewport">
+            <div class="connections-track">
+              <ul class="connections-list"></ul>
+            </div>
+          </div>
+          <button class="connections-next" type="button">Next profiles</button>
+        </section>
+        <section class="connection-stage" id="connection-result" aria-labelledby="match-title">
+          <div class="connection-confetti" aria-hidden="true"></div>
+          <div class="connection-result">
+            <div class="connection-pair" aria-hidden="true" hidden>
+              <span class="connection-avatar connection-you">You</span>
+              <span class="connection-link">↔</span>
+              <span class="connection-avatar connection-partner"></span>
+            </div>
+            <div class="connection-status" role="status" aria-atomic="true">
+              <h2 id="match-title">Find a skill partner</h2>
+              <p class="match-detail">Select an online profile to start.</p>
+            </div>
+            <button class="connection-retry" type="button" hidden>Try again</button>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

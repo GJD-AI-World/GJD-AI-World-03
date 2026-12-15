@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="24 50 410 230">
+  <style>
+    image { animation: logo-ink 12s steps(1, end) infinite; }
+    @keyframes logo-ink {
+      0%, 100% { filter: hue-rotate(0deg) saturate(1.25) brightness(1.08); }
+      25% { filter: hue-rotate(70deg) saturate(1.45) brightness(1.12); }
+      50% { filter: hue-rotate(155deg) saturate(1.35) brightness(1.18); }
+      75% { filter: hue-rotate(240deg) saturate(1.5) brightness(1.1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      image { animation: none; }
+    }
+  </style>
+  <image href="skillswap-logo.jpeg" x="0" y="0" width="457" height="375" preserveAspectRatio="none"/>
+</svg>

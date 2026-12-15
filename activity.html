@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Progress | SkillSwap</title>
+    <link rel="icon" type="image/jpeg" href="assets/skillswap-logo.jpeg">
+    <link rel="icon" type="image/svg+xml" href="assets/skillswap-favicon.svg" sizes="any">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="activity.css">
+    <script src="localization.js" defer></script>
+    <script src="site.js" defer></script>
+    <script src="activity.js" defer></script>
+  </head>
+  <body data-page="activity">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div data-site-header></div>
+    <main id="main" class="container activity-page" data-page-content>
+      <header class="activity-heading">
+        <div>
+          <h1><span class="home-typed activity-typing" style="--letters: 11">My Progress</span></h1>
+          <p class="activity-goal">Keep learning and earn 50 XP today. You're on a 5-day streak!</p>
+        </div>
+        <div class="activity-numbers" aria-label="Progress totals">
+          <div><span class="activity-stat-number">480</span><small>Total XP</small></div>
+          <div><span class="activity-stat-number">15</span><small>Badges Earned</small></div>
+          <div><span class="activity-stat-number">12</span><small>Certificates</small></div>
+        </div>
+      </header>
+
+      <div class="activity-grid">
+        <section class="activity-panel activity-hours" aria-labelledby="activity-hours-title">
+          <div class="activity-panel-heading">
+            <h2 id="activity-hours-title">Learning Hours</h2>
+            <select class="activity-control" aria-label="Learning hours period" data-activity-period hidden>
+              <option value="month">Monthly</option>
+              <option value="quarter">Quarterly</option>
+            </select>
+          </div>
+          <ul class="activity-legend">
+            <li><span>UI/UX Design</span> <strong>87%</strong></li>
+            <li><span>Development</span> <strong>13%</strong></li>
+          </ul>
+          <div class="activity-chart" data-activity-chart></div>
+          <noscript><p>Enable JavaScript to view the Learning Hours chart.</p></noscript>
+        </section>
+
+        <section class="activity-courses" aria-label="Courses in Progress">
+          <article class="activity-panel activity-course activity-course-design" aria-labelledby="activity-design-title">
+            <div class="activity-course-heading">
+              <span class="activity-emblem" aria-hidden="true">✦</span>
+              <div>
+                <h2 id="activity-design-title" translate="no">UI/UX Design with Figma</h2>
+                <p translate="no">Sarah Johnson</p>
+              </div>
+            </div>
+            <dl class="activity-course-stats">
+              <div><dt>Hours</dt><dd>20</dd></div>
+              <div><dt>Lessons</dt><dd>15</dd></div>
+            </dl>
+            <ul class="activity-tags">
+              <li>Beginner</li><li>Design</li><li>UX Learn</li>
+            </ul>
+            <div class="activity-course-progress" role="progressbar" aria-labelledby="activity-design-title" aria-valuenow="60">
+              <div class="activity-track" aria-hidden="true"></div>
+              <div class="activity-progress-label" aria-hidden="true"><span>In Progress</span><strong>60%</strong></div>
+            </div>
+          </article>
+
+          <article class="activity-panel activity-course activity-course-development" aria-labelledby="activity-framer-title">
+            <div class="activity-course-heading">
+              <span class="activity-emblem" aria-hidden="true">↗</span>
+              <div>
+                <h2 id="activity-framer-title" translate="no">Framer Development</h2>
+                <p translate="no">Sarah Johnson</p>
+              </div>
+            </div>
+            <dl class="activity-course-stats">
+              <div><dt>Hours</dt><dd>20</dd></div>
+              <div><dt>Lessons</dt><dd>15</dd></div>
+            </dl>
+            <ul class="activity-tags">
+              <li>Beginner</li><li>Develop</li>
+            </ul>
+            <div class="activity-course-progress" role="progressbar" aria-labelledby="activity-framer-title" aria-valuenow="60">
+              <div class="activity-track" aria-hidden="true"></div>
+              <div class="activity-progress-label" aria-hidden="true"><span>In Progress</span><strong>60%</strong></div>
+            </div>
+          </article>
+        </section>
+
+        <section class="activity-panel activity-badges" aria-labelledby="activity-badges-title">
+          <h2 id="activity-badges-title">Earned Badges</h2>
+          <ul class="activity-badge-list">
+            <li>
+              <span class="activity-emblem activity-badge-design" aria-hidden="true">✧</span>
+              <div>
+                <h3 translate="no">UI/UX Design with Figma</h3>
+                <p>Completed first Figma course</p>
+              </div>
+            </li>
+            <li>
+              <span class="activity-emblem activity-streak" aria-hidden="true"><span class="activity-flame"></span></span>
+              <div>
+                <h3>5-Day Streak</h3>
+                <p>Learned 5 days in a row</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="activity-panel activity-certificates" aria-labelledby="activity-certificates-title">
+          <h2 id="activity-certificates-title">Certificates</h2>
+          <ul class="activity-certificate-list">
+            <li>
+              <span class="activity-pdf" aria-hidden="true">PDF</span>
+              <div>
+                <h3 translate="no">UI/UX Design with Figma</h3>
+                <p><span>Issued</span> <time datetime="2025-01-10">2025-01-10</time></p>
+              </div>
+            </li>
+            <li>
+              <span class="activity-pdf" aria-hidden="true">PDF</span>
+              <div>
+                <h3 translate="no">UI/UX Design with Figma</h3>
+                <p><span>Issued</span> <time datetime="2025-01-10">2025-01-10</time></p>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
